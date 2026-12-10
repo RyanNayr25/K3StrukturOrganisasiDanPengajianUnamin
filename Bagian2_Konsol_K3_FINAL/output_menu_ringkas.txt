@@ -1,0 +1,72 @@
+=== MENU KONSOL — STRUKTUR ORGANISASI & PENGGAJIAN UNAMIN (K3) ===
+Data awal dimuat: 25 simpul (11 unit + 14 pegawai).
+Total sekarang: 14 pegawai, Rp72,700,000.
+
+----- MENU -----
+ 0  Keluar
+ 1  Tampilkan struktur (DFS + total pegawai & total gaji)
+ 2  Tambah unit baru
+ 3  Tambah pegawai baru (Dosen/Staf)
+ 4  Hapus simpul (berdasarkan nama, root tidak boleh dihapus)
+ 5  Pindah simpul (ke induk baru)
+ 6  Gabungkan unit (unit sumber ke unit tujuan)
+ 7  Pecah unit (sebagian anak ke unit baru)
+ 8  Cari simpul (BFS)
+ 9  Simpan ke berkas
+10  Muat dari berkas
+11  Muat ulang data awal (reset ke 25 simpul demo)
+Pilih menu (0-11): Jenis pegawai (1 = Dosen, 2 = Staf): Nama pegawai: Jabatan fungsional (misalnya Lektor): Gaji pokok (angka, misalnya 6500000): Tunjangan (angka, misalnya 1500000): Nama induk (unit): Pegawai 'Yusri Amin, M.Kom.' ditambahkan di bawah 'Prodi Teknik Informatika'.
+Total sekarang: 15 pegawai, Rp78,900,000.
+
+Pilih menu (0-11): Nama simpul yang dihapus: Simpul 'Biro Administrasi Umum' dihapus dari 'Universitas Muhammadiyah Sorong'.
+Total sekarang: 13 pegawai, Rp70,800,000.
+
+Pilih menu (0-11): Nama simpul yang dipindah: Nama induk baru (unit): Simpul 'Lab Komputer B' dipindah ke 'Prodi Teknik Informatika'.
+Total sekarang: 13 pegawai, Rp70,800,000.
+
+Pilih menu (0-11): Nama unit sumber (yang digabungkan): Nama unit tujuan: Unit 'Lab Komputer B' digabungkan ke 'Lab Komputer A'.
+Total sekarang: 13 pegawai, Rp70,800,000.
+
+Pilih menu (0-11): Nama unit yang dipecah: Nama unit baru: Nama anak yang dipindah, dipisah titik koma (;): Unit 'Prodi Teknik Informatika' dipecah; unit baru 'Unit Penelitian & Pengabdian TI' berisi 2 pegawai.
+Total sekarang: 13 pegawai, Rp70,800,000.
+
+Pilih menu (0-11): Nama simpul yang dicari: Ditemukan: 'Unit Penelitian & Pengabdian TI'
+  Jenis       : UnitOrganisasi
+  Induk       : Prodi Teknik Informatika
+  Total gaji  : Rp17,800,000
+  Jumlah pegawai : 2
+
+Pilih menu (0-11): Nama berkas [struktur_k3.txt]: Struktur disimpan ke 'struktur_k3_hasil.txt'.
+
+Pilih menu (0-11): Data awal dimuat ulang (25 simpul, 11 unit + 14 pegawai).
+Total sekarang: 14 pegawai, Rp72,700,000.
+
+Pilih menu (0-11): Nama berkas [struktur_k3.txt]: Struktur dimuat dari 'struktur_k3_hasil.txt'.
+Total sekarang: 13 pegawai, Rp70,800,000.
+
+Pilih menu (0-11): + Universitas Muhammadiyah Sorong [13 pegawai, total Rp70,800,000]
+  + Fakultas Teknik [9 pegawai, total Rp50,000,000]
+    + Prodi Teknik Informatika [5 pegawai, total Rp34,200,000]
+      - Nurul Fitriani, M.T. (Dosen, -) : Rp6,200,000
+      - Siti Marlina (Staf, Gol. -) : Rp4,000,000
+      - Yusri Amin, M.Kom. (Dosen, -) : Rp6,200,000
+      + Unit Penelitian & Pengabdian TI [2 pegawai, total Rp17,800,000]
+        - Mujahidin, S.Kom., M.Kom. (Dosen, -) : Rp8,000,000
+        - Ahmad Fauzan, M.Kom. (Dosen, -) : Rp9,800,000
+    + Prodi Teknik Sipil [2 pegawai, total Rp9,600,000]
+      - Yusuf Pratama, M.T. (Dosen, -) : Rp6,200,000
+      - Dewi Anggraini (Staf, Gol. -) : Rp3,400,000
+    + Lab Komputer A [2 pegawai, total Rp6,200,000]
+      - Rizky Ramadhan (Staf, Gol. -) : Rp3,100,000
+      - Putri Lestari (Staf, Gol. -) : Rp3,100,000
+  + Fakultas Ekonomi dan Bisnis Islam [2 pegawai, total Rp9,900,000]
+    + Prodi Manajemen [2 pegawai, total Rp9,900,000]
+      - Hendra Gunawan, M.M. (Dosen, -) : Rp5,900,000
+      - Fitriani Hamid (Staf, Gol. -) : Rp4,000,000
+  + Fakultas Agama Islam [2 pegawai, total Rp10,900,000]
+    + Prodi Pendidikan Agama Islam [2 pegawai, total Rp10,900,000]
+      - Ust. Abdul Karim, M.Pd.I (Dosen, -) : Rp7,500,000
+      - Maryam Salsabila (Staf, Gol. -) : Rp3,400,000
+Total sekarang: 13 pegawai, Rp70,800,000.
+
+Pilih menu (0-11): Keluar. Sampai jumpa.

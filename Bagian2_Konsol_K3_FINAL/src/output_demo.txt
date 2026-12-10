@@ -1,0 +1,112 @@
+=== STRUKTUR ORGANISASI & PENGGAJIAN UNAMIN (COMPOSITE PATTERN) ===
+
+----- STRUKTUR SEBELUM PENYESUAIAN -----
++ Universitas Muhammadiyah Sorong [14 pegawai, total Rp72,700,000]
+  + Fakultas Teknik [8 pegawai, total Rp43,800,000]
+    + Prodi Teknik Informatika [4 pegawai, total Rp28,000,000]
+      - Mujahidin, S.Kom., M.Kom. (Dosen, Lektor) : Rp8,000,000
+      - Nurul Fitriani, M.T. (Dosen, Asisten Ahli) : Rp6,200,000
+      - Ahmad Fauzan, M.Kom. (Dosen, Lektor Kepala) : Rp9,800,000
+      - Siti Marlina (Staf, Gol. III/a) : Rp4,000,000
+    + Prodi Teknik Sipil [2 pegawai, total Rp9,600,000]
+      - Yusuf Pratama, M.T. (Dosen, Asisten Ahli) : Rp6,200,000
+      - Dewi Anggraini (Staf, Gol. II/c) : Rp3,400,000
+    + Lab Komputer A [1 pegawai, total Rp3,100,000]
+      - Rizky Ramadhan (Staf, Gol. II/b) : Rp3,100,000
+    + Lab Komputer B [1 pegawai, total Rp3,100,000]
+      - Putri Lestari (Staf, Gol. II/b) : Rp3,100,000
+  + Fakultas Ekonomi dan Bisnis Islam [2 pegawai, total Rp9,900,000]
+    + Prodi Manajemen [2 pegawai, total Rp9,900,000]
+      - Hendra Gunawan, M.M. (Dosen, Asisten Ahli) : Rp5,900,000
+      - Fitriani Hamid (Staf, Gol. III/a) : Rp4,000,000
+  + Fakultas Agama Islam [2 pegawai, total Rp10,900,000]
+    + Prodi Pendidikan Agama Islam [2 pegawai, total Rp10,900,000]
+      - Ust. Abdul Karim, M.Pd.I (Dosen, Lektor) : Rp7,500,000
+      - Maryam Salsabila (Staf, Gol. II/c) : Rp3,400,000
+  + Biro Administrasi Umum [2 pegawai, total Rp8,100,000]
+    - Bambang Suryadi (Staf, Gol. III/b) : Rp4,400,000
+    - Indah Permatasari (Staf, Gol. II/d) : Rp3,700,000
+
+Total pegawai   : 14
+Total gaji      : Rp72,700,000
+Rekalkulasi sejauh ini (cache miss): 11
+
+>>> (a) PENAMBAHAN: merekrut dosen baru di Prodi Teknik Informatika ...
+>>> (b) PENGHAPUSAN: Biro Administrasi Umum dibubarkan (dihapus sebagai satu subtree) ...
+>>> (c) PEMINDAHAN: 'Lab Komputer B' dipindah menjadi sub-unit dari 'Prodi Teknik Informatika' ...
+
+----- STRUKTUR SESUDAH (a)-(c) -----
++ Universitas Muhammadiyah Sorong [13 pegawai, total Rp70,800,000]
+  + Fakultas Teknik [9 pegawai, total Rp50,000,000]
+    + Prodi Teknik Informatika [6 pegawai, total Rp37,300,000]
+      - Mujahidin, S.Kom., M.Kom. (Dosen, Lektor) : Rp8,000,000
+      - Nurul Fitriani, M.T. (Dosen, Asisten Ahli) : Rp6,200,000
+      - Ahmad Fauzan, M.Kom. (Dosen, Lektor Kepala) : Rp9,800,000
+      - Siti Marlina (Staf, Gol. III/a) : Rp4,000,000
+      - Yusri Amin, M.Kom. (Dosen, Asisten Ahli) : Rp6,200,000
+      + Lab Komputer B [1 pegawai, total Rp3,100,000]
+        - Putri Lestari (Staf, Gol. II/b) : Rp3,100,000
+    + Prodi Teknik Sipil [2 pegawai, total Rp9,600,000]
+      - Yusuf Pratama, M.T. (Dosen, Asisten Ahli) : Rp6,200,000
+      - Dewi Anggraini (Staf, Gol. II/c) : Rp3,400,000
+    + Lab Komputer A [1 pegawai, total Rp3,100,000]
+      - Rizky Ramadhan (Staf, Gol. II/b) : Rp3,100,000
+  + Fakultas Ekonomi dan Bisnis Islam [2 pegawai, total Rp9,900,000]
+    + Prodi Manajemen [2 pegawai, total Rp9,900,000]
+      - Hendra Gunawan, M.M. (Dosen, Asisten Ahli) : Rp5,900,000
+      - Fitriani Hamid (Staf, Gol. III/a) : Rp4,000,000
+  + Fakultas Agama Islam [2 pegawai, total Rp10,900,000]
+    + Prodi Pendidikan Agama Islam [2 pegawai, total Rp10,900,000]
+      - Ust. Abdul Karim, M.Pd.I (Dosen, Lektor) : Rp7,500,000
+      - Maryam Salsabila (Staf, Gol. II/c) : Rp3,400,000
+
+Total pegawai   : 13
+Total gaji      : Rp70,800,000
+
+>>> (d) PERCOBAAN SIKLUS: memindahkan 'Fakultas Teknik' ke dalam anaknya sendiri 'Prodi Teknik Informatika' ...
+    DITOLAK sesuai rancangan -> Pemindahan ditolak: 'Fakultas Teknik' tidak dapat dipindahkan ke dalam 'Prodi Teknik Informatika' karena akan membentuk SIKLUS (induk baru adalah keturunan dari unit yang dipindah).
+
+>>> PENGGABUNGAN: 'Lab Komputer B' (kini di bawah Prodi TI) digabungkan ke 'Lab Komputer A' ...
+    Induk 'Lab Komputer B' sekarang: null (sudah dilepas dari pohon)
+
+>>> PEMECAHAN: 'Prodi Teknik Informatika' dipecah -- dua dosen senior ditempatkan pada unit baru 'Unit Penelitian & Pengabdian TI' ...
+
+----- STRUKTUR AKHIR (setelah gabung & pecah) -----
++ Universitas Muhammadiyah Sorong [13 pegawai, total Rp70,800,000]
+  + Fakultas Teknik [9 pegawai, total Rp50,000,000]
+    + Prodi Teknik Informatika [5 pegawai, total Rp34,200,000]
+      - Nurul Fitriani, M.T. (Dosen, Asisten Ahli) : Rp6,200,000
+      - Siti Marlina (Staf, Gol. III/a) : Rp4,000,000
+      - Yusri Amin, M.Kom. (Dosen, Asisten Ahli) : Rp6,200,000
+      + Unit Penelitian & Pengabdian TI [2 pegawai, total Rp17,800,000]
+        - Mujahidin, S.Kom., M.Kom. (Dosen, Lektor) : Rp8,000,000
+        - Ahmad Fauzan, M.Kom. (Dosen, Lektor Kepala) : Rp9,800,000
+    + Prodi Teknik Sipil [2 pegawai, total Rp9,600,000]
+      - Yusuf Pratama, M.T. (Dosen, Asisten Ahli) : Rp6,200,000
+      - Dewi Anggraini (Staf, Gol. II/c) : Rp3,400,000
+    + Lab Komputer A [2 pegawai, total Rp6,200,000]
+      - Rizky Ramadhan (Staf, Gol. II/b) : Rp3,100,000
+      - Putri Lestari (Staf, Gol. II/b) : Rp3,100,000
+  + Fakultas Ekonomi dan Bisnis Islam [2 pegawai, total Rp9,900,000]
+    + Prodi Manajemen [2 pegawai, total Rp9,900,000]
+      - Hendra Gunawan, M.M. (Dosen, Asisten Ahli) : Rp5,900,000
+      - Fitriani Hamid (Staf, Gol. III/a) : Rp4,000,000
+  + Fakultas Agama Islam [2 pegawai, total Rp10,900,000]
+    + Prodi Pendidikan Agama Islam [2 pegawai, total Rp10,900,000]
+      - Ust. Abdul Karim, M.Pd.I (Dosen, Lektor) : Rp7,500,000
+      - Maryam Salsabila (Staf, Gol. II/c) : Rp3,400,000
+
+>>> (e) BUKTI CACHE + INVALIDASI BERANTAI:
+    Total gaji Universitas (panggilan ke-1) : Rp70,800,000  [rekalkulasi: 19]
+    Total gaji Universitas (panggilan ke-2) : Rp70,800,000  [rekalkulasi: 19]
+    -> Nilai sama (true) dan jumlah rekalkulasi TIDAK bertambah pada panggilan ke-2 (19 -> 19), membuktikan cache dipakai, bukan dihitung ulang.
+    Cross-check manual total 'Prodi Teknik Informatika': Rp34,200,000 (sesuai cache: Rp34,200,000)
+
+=== PENCARIAN UNIT/PEGAWAI MENGGUNAKAN BFS ===
+    Cari 'Unit Penelitian & Pengabdian TI': DITEMUKAN (UnitOrganisasi)
+    Cari 'Lab Komputer A': DITEMUKAN (UnitOrganisasi)
+    Cari 'Dewi Anggraini': DITEMUKAN (Staf)
+    Cari 'Biro Administrasi Umum': TIDAK DITEMUKAN di struktur saat ini
+
+Total pegawai akhir seluruh universitas : 13
+Total gaji akhir seluruh universitas    : Rp70,800,000

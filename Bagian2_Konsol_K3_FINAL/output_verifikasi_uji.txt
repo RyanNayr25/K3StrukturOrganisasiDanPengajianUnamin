@@ -1,0 +1,17 @@
+LULUS  - totalGajiDanJumlahPegawaiAwalBenar
+LULUS  - tambahLeafMemperbaruiTotal
+LULUS  - tambahMelepasDariIndukLamaSehinggaTidakTerhitungGanda
+LULUS  - objekTidakMunculDiDuaInduk
+LULUS  - pindahMembentukSiklusDitolakDanStrukturTidakBerubah
+LULUS  - cacheBenarSetelahTambahDanHapus
+LULUS  - cacheBenarSetelahPindah
+LULUS  - gabungkanMempertahankanTotalDanMelepasUnitLama
+LULUS  - pecahMempertahankanTotal
+LULUS  - bfsMenemukanSimpulTerdekatDanMengembalikanNullJikaTidakAda
+LULUS  - getAnakTidakDapatDiubahDariLuar
+LULUS  - tambahLeluhurDitolakDanStrukturTidakBerubah
+LULUS  - gabungkanLeluhurDitolakDanTidakSetengahBerubah
+LULUS  - pecahMenolakInputTidakValid
+LULUS  - pindahKeNullDitolakBukanNPE
+
+=== HASIL: 15 LULUS, 0 GAGAL (dari 15 kasus uji) ===

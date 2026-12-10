@@ -1,0 +1,25 @@
+U|Universitas Muhammadiyah Sorong
+  U|Fakultas Teknik
+    U|Prodi Teknik Informatika
+      D|Mujahidin, S.Kom., M.Kom.|8000000
+      D|Nurul Fitriani, M.T.|6200000
+      D|Ahmad Fauzan, M.Kom.|9800000
+      S|Siti Marlina|4000000
+    U|Prodi Teknik Sipil
+      D|Yusuf Pratama, M.T.|6200000
+      S|Dewi Anggraini|3400000
+    U|Lab Komputer A
+      S|Rizky Ramadhan|3100000
+    U|Lab Komputer B
+      S|Putri Lestari|3100000
+  U|Fakultas Ekonomi dan Bisnis Islam
+    U|Prodi Manajemen
+      D|Hendra Gunawan, M.M.|5900000
+      S|Fitriani Hamid|4000000
+  U|Fakultas Agama Islam
+    U|Prodi Pendidikan Agama Islam
+      D|Ust. Abdul Karim, M.Pd.I|7500000
+      S|Maryam Salsabila|3400000
+  U|Biro Administrasi Umum
+    S|Bambang Suryadi|4400000
+    S|Indah Permatasari|3700000
